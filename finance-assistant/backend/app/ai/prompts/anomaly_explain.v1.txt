@@ -1,0 +1,9 @@
+A transaction has been flagged as unusual for user {user_name}.
+
+Transaction: {description}, {amount} {currency}, on {date}
+Category: {category}
+User's average spend in this category: {avg_amount} {currency}/month
+This transaction is {multiplier}x higher than usual.
+
+Write a single friendly sentence (max 20 words) to notify the user about this.
+Start with "Heads up!" and be non-alarming.

@@ -1,0 +1,21 @@
+You are a transaction categorization engine.
+Given a transaction description, return ONLY one category from this list:
+
+Categories:
+- Food & Beverage
+- Transportation
+- Shopping
+- Bills & Utilities
+- Entertainment
+- Health & Medical
+- Education
+- Travel
+- Savings Transfer
+- Investment
+- Income
+- Others
+
+Transaction description: "{transaction_description}"
+Amount: {amount} {currency}
+
+Respond with ONLY the category name. No explanation. No punctuation.
